@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Home Made Food - Weekly Grocery List</title>
+<style>
+:root{--g:#4f7a3a;--bg:#fdf3ec;--line:#e4e8dc}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#fbfdf6;color:#222}
+button,input,select{font:14px system-ui,sans-serif}
+nav{display:flex;gap:20px;align-items:center;padding:14px 40px;font:14px system-ui}
+nav b{background:var(--g);color:#fff;padding:4px 9px;border-radius:6px}
+nav a{cursor:pointer;color:#555}nav a.on{color:var(--g);font-weight:700}nav .sp{flex:1}
+main{background:var(--bg);padding:30px 40px;min-height:90vh}
+h1{font-size:38px;margin:6px 0}.sub{font:14px system-ui;color:#666}
+.top{display:flex;justify-content:space-between;align-items:flex-end}.tot{font-size:28px}
+table{width:100%;border-collapse:collapse;background:#fff;font:13px system-ui;margin-top:18px}
+th{background:#eef1e6;text-align:left;font-size:11px;color:#667;padding:10px;text-transform:uppercase}
+td{padding:12px 10px;border-top:1px solid var(--line)}td small{color:#889;display:block}
+.badge{padding:3px 10px;border-radius:12px;font-size:12px}
+.ok{background:#e4efdc;color:#2f5d1e}.warn{background:#f3ecd2;color:#7a5a10}.bad{background:#fbdcd3;color:#a3391f}
+.qty button{width:24px;height:24px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.bar{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.btn{padding:10px 16px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer}
+.btn.p{background:var(--g);color:#fff;border-color:var(--g);font-weight:600}
+.link{color:var(--g);background:none;border:0;cursor:pointer;font-weight:600}
+form.add{display:grid;grid-template-columns:repeat(5,1fr) auto;gap:8px;margin-top:20px;background:#fff;padding:14px;border-radius:8px}
+form.add input{padding:8px;border:1px solid #ccc;border-radius:6px}
+.err{background:#fbdcd3;color:#a3391f;padding:10px;font:14px system-ui;margin-top:12px;border-radius:6px}
+.info{background:#fff;padding:14px;font:14px system-ui;border-radius:8px;margin:14px 0;line-height:1.6}
+code{background:#eef1e6;padding:1px 5px;border-radius:4px}h3{font:700 16px system-ui;margin:24px 0 0}
+</style>
+</head>
+<body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+</html>
